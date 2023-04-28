@@ -23,7 +23,7 @@ If you want to use it in **6*1 mode** which means that  you implement all this 6
 
 In **6*1 mode** A6 is a variable and user control.
 
-For example, when it is 0 1st LUT is selected and when it is 1,2nd LUT is selected and routed to** O6**.
+For example, when it is 0 1st LUT is selected and when it is 1,2nd LUT is selected and routed to **O6**.
 
 In **5*2 mode** which means we implement 2 functions on the LUT each function has 5 input **A1-A5** and 2 output.
 
@@ -31,9 +31,9 @@ In this case **A6** is permanently constant and it is held to one(i.e not user c
 
 It is controlled through the configuration bit stream.
 
-Both** O6** and **O5** outputs are active.
+Both **O6** and **O5** outputs are active.
 
-Output of 1st LUT is achieved through ** O6 **and other by **O5**.
+Output of 1st LUT is achieved through **O6** and other by **O5**.
 
 
 
