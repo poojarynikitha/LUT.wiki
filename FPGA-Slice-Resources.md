@@ -67,6 +67,12 @@ Output of 1st LUT is achieved through **O6** and other by **O5**.
 * Combinatorial carry look-ahead over the 4 LUT in a slice.
 * Implements faster carry cascading from slice to slice.
 
+## Slice Flip-Flops and Flip-Flop/Latches
+
+![image](https://user-images.githubusercontent.com/126642704/235072825-fa7dc210-7ef2-403a-a360-d8d308d0b924.png)
+
+
+
 
 
 
