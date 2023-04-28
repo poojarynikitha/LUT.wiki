@@ -35,6 +35,29 @@ Both **O6** and **O5** outputs are active.
 
 Output of 1st LUT is achieved through **O6** and other by **O5**.
 
+## Wide Multiplexes
+![image](https://user-images.githubusercontent.com/126642704/235067902-21d6a1e0-2e19-4de0-8390-dd69d31933b0.png)
+
+###  Each F7MUX combines the output of two LUTs together.
+
+* Can implement an arbitrary 7 input function.
+
+* Can implement an 8:1 mux.
+
+###  The F8MUX combines the output of the two F7MUXes.
+
+* Can implement an arbitrary 8 input function.
+* Can implement an 8:1 mux.
+
+* Mux is controlled by BX/CX/Dx slice input.
+
+* Mux output can drive out combinatorially or to the flip-flop/latch.
+
+* Each slice contains two F7MUXes that groups the output of 2 LUTs and can create an 800 mux each slice also contains one of eight MUX that combines the output of the F7 mixes and thus can build a 16:1 mux the mux outputs can drive out of slice or connected to the available flip-flop latch associated with each slice these dedicated muxes are used to improve the speed of large Multiplexers.
+
+
+
+
 
 
 
