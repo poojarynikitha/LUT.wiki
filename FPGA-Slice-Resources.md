@@ -71,6 +71,15 @@ Output of 1st LUT is achieved through **O6** and other by **O5**.
 
 ![image](https://user-images.githubusercontent.com/126642704/235072825-fa7dc210-7ef2-403a-a360-d8d308d0b924.png)
 
+### Each slice has 4 Flip-Flop/Latches(FF/L).
+* Can be configured as either **Flip-Flop** or latches.
+* The D input can come from the **O6** LUT output,the carry chain , wide multiplexer or the **AX/BX/CX/DX **slice input.
+### Each slice also has 4 Flip-Flops(F/F).
+* The D input can come from the **O5** LUT output,or the **AX/BX/CX/DX ** input
+* These dont have access to the  carry chain , wide multiplexer or the slice inputs.
+ If any of the **FF/L** are configured as latches,the **4 FFs **are not available.
+
+
 
 
 
