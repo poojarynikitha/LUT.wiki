@@ -79,6 +79,8 @@ Output of 1st LUT is achieved through **O6** and other by **O5**.
 * These dont have access to the  carry chain , wide multiplexer or the slice inputs.
  If any of the **FF/L** are configured as latches,the **4 FFs **are not available.
 
+### Slice Flip-Flop capabilities
+
 
 
 
