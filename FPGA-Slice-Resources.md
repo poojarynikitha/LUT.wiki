@@ -55,6 +55,19 @@ Output of 1st LUT is achieved through **O6** and other by **O5**.
 
 * Each slice contains two F7MUXes that groups the output of 2 LUTs and can create an 800 mux each slice also contains one of eight MUX that combines the output of the F7 mixes and thus can build a 16:1 mux the mux outputs can drive out of slice or connected to the available flip-flop latch associated with each slice these dedicated muxes are used to improve the speed of large Multiplexers.
 
+## Carry Chain
+
+![image](https://user-images.githubusercontent.com/126642704/235069210-cb5a9eeb-84b3-4ed0-8e7c-e8b92cd176b3.png)
+
+###  Carry Chain can implement fast arithmatic addition and subtraction.
+* Carry out is propogated vertically upward through the four LUT in a slice.
+* because most designs use carry logic extensively and by using it LSB should be placed at the bottom of the carry chain likewise when carry logic is 
+ used bit ordering should followed by the designer LSB being placed beneath the MSB.
+* **Carry look a-head**
+* Combinatorial carry look-ahead over the 4 LUT in a slice.
+* Implements faster carry cascading from slice to slice.
+
+
 
 
 
