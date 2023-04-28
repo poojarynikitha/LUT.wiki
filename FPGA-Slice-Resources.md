@@ -19,9 +19,9 @@ Inside a 6 input LUT we have two 5 input LUT.
 
 1st LUT has 5 input and  2 LUT has 5 input named as **A1,A2,A3,A4,A5**  and they are shorted and 6th input is connected to the select line of 2*1 mux.
 
-If you want to use it in 6*1 mode which means that  you implement all this 6 variables in a single function.
+If you want to use it in **6*1 mode** which means that  you implement all this 6 variables in a single function.
 
-In 6*1 mode A6 is a variable and user control.
+In **6*1 mode** A6 is a variable and user control.
 
 For example, when it is 0 1st LUT is selected and when it is 1,2nd LUT is selected and routed to** O6**.
 
@@ -33,7 +33,7 @@ It is controlled through the configuration bit stream.
 
 Both** O6** and **O5** outputs are active.
 
-Output of 1st LUT is achieved through** O6 **and other by **O5**.
+Output of 1st LUT is achieved through ** O6 **and other by **O5**.
 
 
 
